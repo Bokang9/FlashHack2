@@ -35,3 +35,6 @@ Flash-Hack demonstrates how targeted app design can turn everyday scrolling habi
 * Geeksforgeeks, 2025. [Kotlin list: listOf ()](https://www.geeksforgeeks.org/kotlin/kotlin-list-listof/) [Accessed 03 May 2026].
 * Geeksforgeeks, 2025. [Kotlin if-expression](https://www.geeksforgeeks.org/kotlin/kotlin-if-else-expression/) [Accessed on 03 May 2026].
 * Medium, 2023. [Developing a Flashcard App: A journey through Android Studio](https://medium.com/@vsaladi3/developing-a-flashcard-app-a-journey-through-android-studio-2b038ee405ef) [Accessed on 03 May 2026].
+
+link for FlashHack youtube video
+https://youtu.be/ugaJzHbhnlg
