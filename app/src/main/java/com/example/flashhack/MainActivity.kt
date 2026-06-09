@@ -474,6 +474,7 @@ fun ScoreScreen(
                     color = Color(0xFF667eea)
                 )
             }
+            // button
 
             Button(
                 onClick = onRetakeClick,
